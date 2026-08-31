@@ -1,0 +1,31 @@
+1.lo que pide es hacer un tipo tienda en la que se pueda ingresar pedidos y devolver un descuento dependiendo la cantidad de productos y si es registrado
+
+2.cantidad de productos, importe de compra, si es cliente o no y metodo de envio. Resultados resumen de importe, descuentos, costo de envio y total de pago.
+
+3.costo producto 1: $10.000; costo producto 2: $3.000; costo producto 3: $2.500 si es registrado 15% de descuento, maxima cantidad de productos 60, costo de envios $700, estandar $0, express $1200. valor maximo de compra sin contar metodo de envio: $600.000
+si el cliente es registrado, verificar si el importe es negativo, cantidad menor a 1, envios inexistentes y datos invalidos
+
+4.
+la cantidad de productos, si es cliente registrado y el método de envío
+condiciones
+regla comercial: al comprar más de dos productos debe adquiere un descuento del 2%
+descuentos
+costo de envio
+resumen de importe
+total de todo
+pedir importe de compra
+validaciones
+5.
+caso nomral:
+el cliente pide comprar 5 productos 2 del N°1 y 3 del N°2, es registrado, express
+verificar si es registrado, si compra mas de dos cosas y cual envio quiere
+si se aplica porque compra 5 cosas
+descuentos aplicados: 15% registrado, 2% compra mas de 2 productos
+costo:$1200
+2 de N°1: 20.000 3 N°2: 9.000 subtotal: 29.000
+total con descuentos: 25.357
+devuelve la cantidad exacta
+todo correcto
+
+
+
